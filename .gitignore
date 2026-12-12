@@ -1,0 +1,45 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# opencode
+.opencode/
+
+# Data caches
+data/cache/
+data/chroma_db/
+
+# Vector DB persistence
+vectordb/
+
+# Uploads
+data/uploads/
+
+# Server logs
+server_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary scripts
+ingest_script.py
+temp_*.py
+simple_server.py
